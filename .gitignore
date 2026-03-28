@@ -1,0 +1,25 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments and local Python config
+.venv/
+.python-version
+
+# Local runtime artifacts and private notes
+logs/
+tasks/
+
+# OS/editor noise
+.DS_Store
