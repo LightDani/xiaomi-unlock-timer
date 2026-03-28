@@ -1,0 +1,5 @@
+# Generated from pyproject.toml for conventional pip users.
+colorama>=0.4.6
+icmplib>=3.0.4
+ntplib>=0.4.0
+urllib3>=2.5.0

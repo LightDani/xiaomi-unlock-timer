@@ -1,0 +1,12 @@
+[project]
+name = "xiaomi-unlock-timer"
+version = "0.1.0"
+description = "Precision-timed Xiaomi bootloader unlock request runner with NTP sync and latency-based offsets."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "colorama>=0.4.6",
+    "icmplib>=3.0.4",
+    "ntplib>=0.4.0",
+    "urllib3>=2.5.0",
+]
